@@ -11,7 +11,6 @@ public class HomeController(IWebHostEnvironment env) : Controller
             return RedirectToAction("Login", "Account");
         }
 
-        ViewBag.Username = HttpContext.Session.GetString("Username");
         return View();
     }
 
